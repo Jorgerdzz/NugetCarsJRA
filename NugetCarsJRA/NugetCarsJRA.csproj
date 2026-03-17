@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Title>NugetCochesATM</Title>
+    <Authors>$(AssemblyName), coches, atleti, jra, atm</Authors>
+    <Description>Nueget de coches ATM</Description>
+    <PackageIcon>atletiaviacion.png</PackageIcon>
+    <PackageTags>tajamar;coches;atm;jra;atleti</PackageTags>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="atletiaviacion.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
