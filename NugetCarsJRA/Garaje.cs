@@ -89,6 +89,27 @@ namespace NugetCarsJRA
 
             };
             this.coches.Add(c);
+
+            c = new Coche
+
+            {
+
+                IdCoche = 4
+
+                ,
+
+                Marca = "BMV"
+
+                ,
+
+                Modelo = "E46"
+
+                ,
+
+                Imagen = "http://iconroad.es/onewebmedia/Iconos%20Citro%C3%ABn%202CV%20En%20el%20cine%204.png"
+
+            };
+            this.coches.Add(c);
         }
 
         public List<Coche> GetCoches()

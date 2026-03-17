@@ -10,6 +10,7 @@
     <PackageIcon>atletiaviacion.png</PackageIcon>
     <PackageTags>tajamar;coches;atm;jra;atleti</PackageTags>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Version>2.0</Version>
   </PropertyGroup>
 
   <ItemGroup>
